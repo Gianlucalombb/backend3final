@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.5",
+    "supertest": "^7.2.2"
+  },
+  "scripts": {
+    "test": "mocha ./test/*.js --exit",
+    "start": "node src/app.js"
+  }
+}
